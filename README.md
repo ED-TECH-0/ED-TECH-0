@@ -6,7 +6,7 @@
 
 ```console
 vishal@siddha:~$ whoami
-vishal v · systems, security and ai engineer · creator of sydra os
+vishal v · systems, security and ai engineer · 
 
 vishal@siddha:~$ cat ~/status
 building   sydra-os   [in development]   arch-based glass desktop for builders and gamers
